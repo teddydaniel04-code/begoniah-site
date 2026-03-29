@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Begoniah ❤️</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+margin:0;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:40px;
+}
+
+h1{
+font-size:50px;
+color:white;
+}
+
+p{
+font-size:18px;
+}
+
+.card{
+background:white;
+padding:25px;
+margin:25px auto;
+width:70%;
+max-width:600px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+img{
+width:220px;
+border-radius:15px;
+margin:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button{
+background:#ff4b7d;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:12px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff2a63;
+}
+
+#secret{
+display:none;
+margin-top:15px;
+font-weight:bold;
+color:#ff2a63;
+}
+
+/* floating hearts */
+
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+
+</style>
+
+<script>
+
+function showMessage(){
+document.getElementById("secret").style.display="block";
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,600);
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>For Begoniah ❤️</h1>
+<p>I made this little corner of the internet just for you.</p>
+
+<div class="card">
+
+<h2>Reasons I Like You</h2>
+
+<p>• Your smile</p>
+<p>• The way you make my day better</p>
+<p>• Talking to you never gets boring</p>
+<p>• You’re honestly my favorite person</p>
+
+</div>
+
+<div class="card">
+
+<h2>Our Moments 📸</h2>
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+
+</div>
+
+<div class="card">
+
+<h2>Click This 👀</h2>
+
+<button onclick="showMessage()">Click Me</button>
+
+<p id="secret">
+Begoniah, you make life feel lighter and happier.  
+I’m really lucky to know you ❤️
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>A Song That Reminds Me of You 🎵</h2>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4lXz2PfGhezzkVcDwO09Tx?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+</div>
+
+</div>
+
+</body>
+</html>
